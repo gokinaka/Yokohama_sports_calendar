@@ -1,320 +1,5 @@
 [
   {
-    "team": "横浜ビー・コルセアーズ",
-    "sport": "basketball",
-    "league": "B.LEAGUE PREMIER",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-07",
-    "weekday": "月",
-    "time": "19:05",
-    "homeAway": "home",
-    "venue": "横浜BUNTAI",
-    "opponent": "京都",
-    "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "NECレッドロケッツ川崎",
-    "sport": "volleyball",
-    "league": "SVリーグ",
-    "competition": "fivb",
-    "date": "2026-12-08",
-    "weekday": "火",
-    "time": "22:00",
-    "homeAway": null,
-    "venue": "Wlamir Marques Multi-Sports Gymnasium：ブラジル／サンパウロ",
-    "opponent": "Eczacıbaşı Peron Istanbul",
-    "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "天皇杯　ラウンド16（4回戦）",
-    "date": "2026-12-09",
-    "weekday": "水",
-    "time": "19:00",
-    "homeAway": null,
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "川崎フロンターレ",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "天皇杯 JFA 第106回 全日本サッカー選手権大会 ラウンド16",
-    "date": "2026-12-09",
-    "weekday": "水",
-    "time": "19:00",
-    "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "横浜F・マリノス",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "横浜エクセレンス",
-    "sport": "basketball",
-    "league": "B.LEAGUE ONE",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-09",
-    "weekday": "水",
-    "time": "19:05",
-    "homeAway": "home",
-    "venue": "横浜BUNTAI",
-    "opponent": "福岡",
-    "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "NECレッドロケッツ川崎",
-    "sport": "volleyball",
-    "league": "SVリーグ",
-    "competition": "fivb",
-    "date": "2026-12-10",
-    "weekday": "木",
-    "time": "01:30",
-    "homeAway": null,
-    "venue": "Wlamir Marques Multi-Sports Gymnasium：ブラジル／サンパウロ",
-    "opponent": "Club Alianza Lima",
-    "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
-    "region": "outside"
-  },
-  {
-    "team": "NECレッドロケッツ川崎",
-    "sport": "volleyball",
-    "league": "SVリーグ",
-    "competition": "fivb",
-    "date": "2026-12-11",
-    "weekday": "金",
-    "time": "08:30",
-    "homeAway": null,
-    "venue": "Wlamir Marques Multi-Sports Gymnasium：ブラジル／サンパウロ",
-    "opponent": "Osasco São Cristóvão Saúde ",
-    "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
-    "region": "outside"
-  },
-  {
-    "team": "富士通レッドウェーブ",
-    "sport": "basketball",
-    "league": "Wリーグ",
-    "competition": "大樹生命Wリーグ2026-27 レギュラーシーズン 第7週 GAME 1",
-    "date": "2026-12-12",
-    "weekday": "土",
-    "time": "14:00",
-    "homeAway": null,
-    "venue": "ほねごりスカイアリーナ（市民体育館）",
-    "opponent": "シャンソン化粧品 シャンソン Vマジック",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜ビー・コルセアーズ",
-    "sport": "basketball",
-    "league": "B.LEAGUE PREMIER",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-12",
-    "weekday": "土",
-    "time": "14:05",
-    "homeAway": "away",
-    "venue": "YKK APアリーナ",
-    "opponent": "富山",
-    "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜エクセレンス",
-    "sport": "basketball",
-    "league": "B.LEAGUE ONE",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-12",
-    "weekday": "土",
-    "time": "14:05",
-    "homeAway": "away",
-    "venue": "松山市総合コミュニティセンター",
-    "opponent": "愛媛",
-    "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
-    "region": "outside"
-  },
-  {
-    "team": "川崎ブレイブサンダース",
-    "sport": "basketball",
-    "league": "B.LEAGUE PREMIER",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-12",
-    "weekday": "土",
-    "time": "15:05",
-    "homeAway": "away",
-    "venue": "アダストリアみとアリーナ",
-    "opponent": "茨城",
-    "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
-    "region": "outside"
-  },
-  {
-    "team": "木下アビエル神奈川",
-    "sport": "tabletennis",
-    "league": "ノジマTリーグ",
-    "competition": "女子",
-    "date": "2026-12-12",
-    "weekday": "土",
-    "time": "17:00",
-    "homeAway": "home",
-    "venue": "船橋アリーナ",
-    "opponent": "ニッペM",
-    "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第19節",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "13:00",
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "V･ファーレン長崎",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "横浜キヤノンイーグルス",
-    "sport": "rugby",
-    "league": "リーグワン",
-    "competition": "NTTジャパンラグビー リーグワン 2026-27 ディビジョン1 第1節",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "13:40",
-    "homeAway": "away",
-    "venue": "相模原ギオンスタジアム (神奈川県)",
-    "opponent": "三菱重工相模原ダイナボアーズ",
-    "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第22節",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "14:00",
-    "homeAway": "home",
-    "venue": "レモンＳ",
-    "opponent": "ＦＣ今治",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "富士通レッドウェーブ",
-    "sport": "basketball",
-    "league": "Wリーグ",
-    "competition": "大樹生命Wリーグ2026-27 レギュラーシーズン 第7週 GAME 2",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "14:00",
-    "homeAway": null,
-    "venue": "ほねごりスカイアリーナ（市民体育館）",
-    "opponent": "シャンソン化粧品 シャンソン Vマジック",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜ビー・コルセアーズ",
-    "sport": "basketball",
-    "league": "B.LEAGUE PREMIER",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "14:05",
-    "homeAway": "away",
-    "venue": "YKK APアリーナ",
-    "opponent": "富山",
-    "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜エクセレンス",
-    "sport": "basketball",
-    "league": "B.LEAGUE ONE",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "14:05",
-    "homeAway": "away",
-    "venue": "松山市総合コミュニティセンター",
-    "opponent": "愛媛",
-    "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
-    "region": "outside"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第19節",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "15:00",
-    "homeAway": "away",
-    "venue": "埼玉スタジアム２００２",
-    "opponent": "浦和レッズ",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "outside"
-  },
-  {
-    "team": "川崎ブレイブサンダース",
-    "sport": "basketball",
-    "league": "B.LEAGUE PREMIER",
-    "competition": "レギュラーシーズン",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "15:05",
-    "homeAway": "away",
-    "venue": "アダストリアみとアリーナ",
-    "opponent": "茨城",
-    "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
-    "region": "outside"
-  },
-  {
-    "team": "木下アビエル神奈川",
-    "sport": "tabletennis",
-    "league": "ノジマTリーグ",
-    "competition": "女子",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "16:00",
-    "homeAway": "home",
-    "venue": "船橋アリーナ",
-    "opponent": "日本生命",
-    "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
-    "region": "outside"
-  },
-  {
     "team": "アースフレンズBM東京・神奈川",
     "sport": "handball",
     "league": "リーグH",
@@ -326,7 +11,7 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "堺リエゾン",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -341,7 +26,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "広島",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -356,7 +41,7 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：RED(WHITE)】",
     "opponent": "Astemoリヴァーレ茨城",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "kanagawa"
   },
   {
@@ -371,7 +56,7 @@
     "venue": "LaLa arena TOKYO-BAY",
     "opponent": "千葉J",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -386,7 +71,7 @@
     "venue": "泉大津市立総合体育館",
     "opponent": "アルバモス大阪高石",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -401,7 +86,7 @@
     "venue": "大浜だいしんアリーナ",
     "opponent": "デンソー アイリス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -416,7 +101,7 @@
     "venue": "ノエビアスタジアム神戸",
     "opponent": "ヴィッセル神戸",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "outside"
   },
   {
@@ -431,7 +116,7 @@
     "venue": "北海きたえーる",
     "opponent": "北海道",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -446,7 +131,7 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：WHITE(RED)】",
     "opponent": "Astemoリヴァーレ茨城",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "kanagawa"
   },
   {
@@ -461,7 +146,7 @@
     "venue": "Uvanceとどろきスタジアム by Fujitsu",
     "opponent": "柏レイソル",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "kanagawa"
   },
   {
@@ -476,7 +161,7 @@
     "venue": "横浜武道館",
     "opponent": "新潟",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -491,7 +176,7 @@
     "venue": "福岡武道館",
     "opponent": "九州",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "outside"
   },
   {
@@ -506,7 +191,7 @@
     "venue": "大浜だいしんアリーナ",
     "opponent": "デンソー アイリス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -521,7 +206,7 @@
     "venue": "LaLa arena TOKYO-BAY",
     "opponent": "千葉J",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -536,7 +221,7 @@
     "venue": "北海きたえーる",
     "opponent": "北海道",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -551,7 +236,7 @@
     "venue": "日産スタジアム (神奈川県)",
     "opponent": "東京サンゴリアス",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "kanagawa"
   },
   {
@@ -566,23 +251,23 @@
     "venue": "横浜武道館",
     "opponent": "新潟",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
-    "team": "川崎フロンターレ",
+    "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
-    "competition": "天皇杯 JFA 第106回 全日本サッカー選手権大会 準々決勝",
+    "competition": "天皇杯　準々決勝",
     "date": "2026-12-23",
     "weekday": "水",
-    "time": null,
+    "time": "19:00",
     "homeAway": null,
-    "venue": "未定",
-    "opponent": "対戦相手未定",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "unknown"
+    "venue": "ニッパツ三ツ沢球技場",
+    "opponent": "横浜FC",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
   },
   {
     "team": "木下アビエル神奈川",
@@ -596,7 +281,7 @@
     "venue": "代々木第二体育館（渋谷区）",
     "opponent": "日本生命",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "outside"
   },
   {
@@ -611,7 +296,7 @@
     "venue": "ヤマト市民体育館前橋【ユニ：RED(WHITE)】",
     "opponent": "群馬グリーンウイングス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -626,7 +311,7 @@
     "venue": "かみす防災アリーナ",
     "opponent": "ＥＮＥＯＳサンフラワーズ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -641,7 +326,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "仙台",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -656,7 +341,7 @@
     "venue": "金沢市総合体育館",
     "opponent": "金沢",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -671,7 +356,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "千葉J",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -686,7 +371,7 @@
     "venue": "ヤマト市民体育館前橋【ユニ：RED(WHITE)】",
     "opponent": "群馬グリーンウイングス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -701,7 +386,7 @@
     "venue": "かみす防災アリーナ",
     "opponent": "ＥＮＥＯＳサンフラワーズ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -716,7 +401,7 @@
     "venue": "金沢市総合体育館",
     "opponent": "金沢",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -731,22 +416,7 @@
     "venue": "ホンダヒート・グリーンスタジアム (栃木県)",
     "opponent": "栃木ホンダヒート",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
-    "region": "outside"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "天皇杯 JFA 第106回 全日本サッカー選手権大会 準決勝",
-    "date": "2026-12-27",
-    "weekday": "日",
-    "time": "15:05",
-    "homeAway": null,
-    "venue": "フクダ電子アリーナ",
-    "opponent": "対戦相手未定",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -761,7 +431,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "仙台",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -776,7 +446,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "千葉J",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -791,22 +461,7 @@
     "venue": "ホワイトリング",
     "opponent": "信州",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
-    "region": "outside"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "天皇杯 JFA 第106回 全日本サッカー選手権大会 決勝",
-    "date": "2027-01-01",
-    "weekday": null,
-    "time": "13:45",
-    "homeAway": null,
-    "venue": "MUFGスタジアム",
-    "opponent": "対戦相手未定",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -821,7 +476,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "秋田",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -836,7 +491,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "A千葉",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -851,7 +506,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "A千葉",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -866,7 +521,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "秋田",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -881,7 +536,7 @@
     "venue": "駒沢体育館 Aコート",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -896,7 +551,7 @@
     "venue": "国立代々木競技場第二体育館",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -911,7 +566,7 @@
     "venue": "国立代々木競技場第二体育館",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -926,7 +581,7 @@
     "venue": "INPEX酒田アリーナ【ユニ：WHITE(RED)】",
     "opponent": "アランマーレ秋田庄内",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -941,7 +596,7 @@
     "venue": "ニッパツ三ツ沢球技場 (神奈川県)",
     "opponent": "ヤマハ静岡ブルーレヴズ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "kanagawa"
   },
   {
@@ -956,7 +611,7 @@
     "venue": "横浜国際プール",
     "opponent": "九州",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "kanagawa"
   },
   {
@@ -971,7 +626,7 @@
     "venue": "INPEX酒田アリーナ【ユニ：WHITE(RED)】",
     "opponent": "アランマーレ秋田庄内",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -986,7 +641,7 @@
     "venue": "国立代々木競技場第二体育館",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -1001,7 +656,7 @@
     "venue": "横浜国際プール",
     "opponent": "トップ",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "kanagawa"
   },
   {
@@ -1016,7 +671,7 @@
     "venue": "ノエビアスタジアム神戸 (兵庫県)",
     "opponent": "コベルコ神戸スティーラーズ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -1031,7 +686,7 @@
     "venue": "SAGAアリーナ【ユニ：RED(WHITE)】",
     "opponent": "SAGA久光スプリングス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -1046,7 +701,7 @@
     "venue": "SAGAアリーナ【ユニ：RED(WHITE)】",
     "opponent": "SAGA久光スプリングス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -1061,7 +716,7 @@
     "venue": "横浜武道館",
     "opponent": "立川",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -1076,7 +731,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "神戸",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -1091,7 +746,7 @@
     "venue": "バンダイナムコアリーナ松江(松江市総合体育館)",
     "opponent": "島根",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1106,7 +761,7 @@
     "venue": "EBARA WAVE アリーナおおた【ユニ：RED(WHITE)】",
     "opponent": "大阪マーヴェラス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -1121,7 +776,7 @@
     "venue": "岐阜メモリアルセンター で愛ドーム",
     "opponent": "岐阜",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -1136,7 +791,7 @@
     "venue": "ニッパツ三ツ沢球技場 (神奈川県)",
     "opponent": "トヨタヴェルブリッツ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "kanagawa"
   },
   {
@@ -1151,7 +806,7 @@
     "venue": "EBARA WAVE アリーナおおた【ユニ：RED(WHITE)】",
     "opponent": "大阪マーヴェラス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -1166,7 +821,7 @@
     "venue": "岐阜メモリアルセンター で愛ドーム",
     "opponent": "岐阜",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -1181,7 +836,7 @@
     "venue": "豊橋市総合体育館",
     "opponent": "三遠",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1196,7 +851,7 @@
     "venue": "LaLa arena TOKYO-BAY",
     "opponent": "千葉J",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -1211,7 +866,7 @@
     "venue": "おおきにアリーナ舞洲",
     "opponent": "大阪",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1226,7 +881,7 @@
     "venue": "広島グリーンアリーナ",
     "opponent": "広島",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -1236,12 +891,12 @@
     "competition": "大樹生命Wリーグ ユナイテッドカップ2026-27 GAME1",
     "date": "2027-01-29",
     "weekday": "金",
-    "time": null,
+    "time": "19:00",
     "homeAway": null,
     "venue": "横浜武道館",
     "opponent": "トヨタ自動車 アンテロープス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "kanagawa"
   },
   {
@@ -1256,23 +911,8 @@
     "venue": "TOYOTA ARENA TOKYO",
     "opponent": "東京SR",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
-  },
-  {
-    "team": "富士通レッドウェーブ",
-    "sport": "basketball",
-    "league": "Wリーグ",
-    "competition": "大樹生命Wリーグ ユナイテッドカップ2026-27 SEMI FINAL",
-    "date": "2027-01-30",
-    "weekday": "土",
-    "time": null,
-    "homeAway": null,
-    "venue": "横浜武道館",
-    "opponent": "デンソー アイリス",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
-    "region": "kanagawa"
   },
   {
     "team": "川崎ブレイブサンダース",
@@ -1286,7 +926,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "宇都宮",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -1301,22 +941,22 @@
     "venue": "セーレン・ドリームアリーナ（福井県営体育館）",
     "opponent": "福井",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
     "team": "富士通レッドウェーブ",
     "sport": "basketball",
     "league": "Wリーグ",
-    "competition": "大樹生命Wリーグ ユナイテッドカップ2026-27 FINAL STAGE",
-    "date": "2027-01-31",
-    "weekday": "日",
-    "time": null,
+    "competition": "大樹生命Wリーグ ユナイテッドカップ2026-27 SEMI FINAL",
+    "date": "2027-01-30",
+    "weekday": "土",
+    "time": "17:00",
     "homeAway": null,
     "venue": "横浜武道館",
-    "opponent": null,
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "opponent": "デンソー アイリス",
+    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "kanagawa"
   },
   {
@@ -1331,8 +971,23 @@
     "venue": "KBSホール（京都市）",
     "opponent": "京都",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "outside"
+  },
+  {
+    "team": "富士通レッドウェーブ",
+    "sport": "basketball",
+    "league": "Wリーグ",
+    "competition": "大樹生命Wリーグ ユナイテッドカップ2026-27 FINAL STAGE",
+    "date": "2027-01-31",
+    "weekday": "日",
+    "time": "14:00",
+    "homeAway": null,
+    "venue": "横浜武道館",
+    "opponent": null,
+    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜エクセレンス",
@@ -1346,7 +1001,7 @@
     "venue": "セーレン・ドリームアリーナ（福井県営体育館）",
     "opponent": "福井",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -1361,7 +1016,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "宇都宮",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -1376,7 +1031,7 @@
     "venue": "TOYOTA ARENA TOKYO",
     "opponent": "東京SR",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1391,7 +1046,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "琉球",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -1406,7 +1061,7 @@
     "venue": "横浜武道館",
     "opponent": "静岡",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -1421,7 +1076,7 @@
     "venue": "ハピネスアリーナ",
     "opponent": "長崎",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -1436,7 +1091,7 @@
     "venue": "横浜武道館",
     "opponent": "青森",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -1451,7 +1106,7 @@
     "venue": "東大阪アリーナ",
     "opponent": "ニッペM",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "outside"
   },
   {
@@ -1466,7 +1121,7 @@
     "venue": "北海きたえーる",
     "opponent": "北海道",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1481,7 +1136,7 @@
     "venue": "黒部市総合体育センター【ユニ：RED(WHITE)】",
     "opponent": "KUROBEアクアフェアリーズ富山",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -1496,7 +1151,7 @@
     "venue": "スピアーズえどりくフィールド（江戸川区陸上競技場） (東京都)",
     "opponent": "クボタスピアーズ船橋・東京ベイ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -1511,7 +1166,7 @@
     "venue": "横浜武道館",
     "opponent": "青森",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -1526,7 +1181,7 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "大崎オーソル埼玉",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -1541,7 +1196,7 @@
     "venue": "北海きたえーる",
     "opponent": "北海道",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1556,7 +1211,7 @@
     "venue": "黒部市総合体育センター【ユニ：RED(WHITE)】",
     "opponent": "KUROBEアクアフェアリーズ富山",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -1571,7 +1226,7 @@
     "venue": "ハピネスアリーナ",
     "opponent": "長崎",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -1586,7 +1241,7 @@
     "venue": "滋賀ダイハツアリーナ",
     "opponent": "滋賀",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1601,7 +1256,7 @@
     "venue": "アリーナ立川立飛",
     "opponent": "ジークスター東京",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -1616,38 +1271,8 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "東京SR",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第21節",
-    "date": "2027-02-13",
-    "weekday": null,
-    "time": null,
-    "homeAway": "away",
-    "venue": "サンガスタジアム by KYOCERA",
-    "opponent": "京都サンガF.C.",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "outside"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第21節",
-    "date": "2027-02-13",
-    "weekday": null,
-    "time": null,
-    "homeAway": "away",
-    "venue": "ノエビアスタジアム神戸",
-    "opponent": "ヴィッセル神戸",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "outside"
   },
   {
     "team": "横浜キヤノンイーグルス",
@@ -1661,7 +1286,22 @@
     "venue": "秩父宮ラグビー場 (東京都)",
     "opponent": "ブラックラムズ東京",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
+    "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第21節",
+    "date": "2027-02-13",
+    "weekday": "土",
+    "time": "13:00",
+    "homeAway": "away",
+    "venue": "サンガスタジアム by KYOCERA",
+    "opponent": "京都サンガF.C.",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "outside"
   },
   {
@@ -1676,7 +1316,7 @@
     "venue": "泉大津市立総合体育館",
     "opponent": "ゴールデンウルヴス福岡",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -1691,8 +1331,23 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：RED(WHITE)】",
     "opponent": "デンソーエアリービーズ",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "kanagawa"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第21節",
+    "date": "2027-02-13",
+    "weekday": "土",
+    "time": "15:00",
+    "homeAway": "away",
+    "venue": "ノエビアスタジアム神戸",
+    "opponent": "ヴィッセル神戸",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
+    "region": "outside"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -1705,8 +1360,8 @@
     "homeAway": null,
     "venue": "バルドラール浦安アリーナ",
     "opponent": "トヨタ紡織 サンシャインラビッツ",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -1721,7 +1376,7 @@
     "venue": "ロートアリーナ奈良",
     "opponent": "奈良",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -1736,7 +1391,7 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：RED(WHITE)】",
     "opponent": "デンソーエアリービーズ",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "kanagawa"
   },
   {
@@ -1751,7 +1406,7 @@
     "venue": "ロートアリーナ奈良",
     "opponent": "奈良",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -1766,7 +1421,7 @@
     "venue": "バルドラール浦安アリーナ",
     "opponent": "トヨタ紡織 サンシャインラビッツ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -1781,7 +1436,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "長崎",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -1796,7 +1451,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "京都",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -1811,7 +1466,7 @@
     "venue": "オープンハウスアリーナ太田",
     "opponent": "群馬",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -1826,23 +1481,8 @@
     "venue": "SAGAアリーナ",
     "opponent": "佐賀",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第22節",
-    "date": "2027-02-20",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "FC町田ゼルビア",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
   },
   {
     "team": "川崎フロンターレ",
@@ -1850,29 +1490,14 @@
     "league": "J1",
     "competition": "2026/27明治安田J1リーグ 第22節",
     "date": "2027-02-20",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "13:00",
     "homeAway": "away",
     "venue": "フクダ電子アリーナ",
     "opponent": "ジェフユナイテッド千葉",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第23節",
-    "date": "2027-02-20",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "home",
-    "venue": "レモンＳ",
-    "opponent": "ヴァンラーレ八戸",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
-    "region": "kanagawa"
   },
   {
     "team": "NECレッドロケッツ川崎",
@@ -1886,8 +1511,23 @@
     "venue": "深谷ビッグタートル【ユニ：RED(WHITE)】",
     "opponent": "埼玉上尾メディックス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第23節",
+    "date": "2027-02-20",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "レモンＳ",
+    "opponent": "ヴァンラーレ八戸",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜キヤノンイーグルス",
@@ -1901,7 +1541,7 @@
     "venue": "熊谷スポーツ文化公園ラグビー場 (埼玉県)",
     "opponent": "埼玉ワイルドナイツ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -1916,7 +1556,7 @@
     "venue": "日立市池の川さくらアリーナ",
     "opponent": "日立ハイテク クーガーズ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -1931,7 +1571,7 @@
     "venue": "カルッツかわさき",
     "opponent": "京都",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "kanagawa"
   },
   {
@@ -1946,7 +1586,7 @@
     "venue": "エスフォルタアリーナ八王子(メイン)",
     "opponent": "八王子",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -1961,8 +1601,23 @@
     "venue": "深谷ビッグタートル【ユニ：WHITE(RED)】",
     "opponent": "埼玉上尾メディックス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第22節",
+    "date": "2027-02-21",
+    "weekday": "日",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "FC町田ゼルビア",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜エクセレンス",
@@ -1976,7 +1631,7 @@
     "venue": "エスフォルタアリーナ八王子(メイン)",
     "opponent": "八王子",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -1991,7 +1646,7 @@
     "venue": "日立市池の川さくらアリーナ",
     "opponent": "日立ハイテク クーガーズ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -2006,7 +1661,7 @@
     "venue": "カルッツかわさき",
     "opponent": "ニッペM",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "kanagawa"
   },
   {
@@ -2021,7 +1676,7 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "トヨタ自動車東日本レガロッソ宮城",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -2036,7 +1691,7 @@
     "venue": "横浜武道館",
     "opponent": "新潟",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -2051,38 +1706,8 @@
     "venue": "横浜武道館",
     "opponent": "金沢",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第23節",
-    "date": "2027-02-27",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "セレッソ大阪",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第24節",
-    "date": "2027-02-27",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "away",
-    "venue": "ＪＩＴス",
-    "opponent": "ヴァンフォーレ甲府",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
-    "region": "outside"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -2096,7 +1721,7 @@
     "venue": "豊橋市総合体育館",
     "opponent": "アイシン ウィングス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -2111,7 +1736,22 @@
     "venue": "MUFGスタジアム",
     "opponent": "FC町田ゼルビア",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
+    "region": "outside"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第24節",
+    "date": "2027-02-27",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "away",
+    "venue": "ＪＩＴス",
+    "opponent": "ヴァンフォーレ甲府",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "outside"
   },
   {
@@ -2126,7 +1766,7 @@
     "venue": "ウィングアリーナ刈谷",
     "opponent": "ブレイヴキングス刈谷",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -2141,8 +1781,23 @@
     "venue": "パークアリーナ小牧【ユニ：WHITE(RED)】",
     "opponent": "アリーザ愛知",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第23節",
+    "date": "2027-02-27",
+    "weekday": "土",
+    "time": "15:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "セレッソ大阪",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜エクセレンス",
@@ -2156,7 +1811,7 @@
     "venue": "横浜武道館",
     "opponent": "金沢",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -2171,7 +1826,7 @@
     "venue": "長野運動公園総合体育館",
     "opponent": "日本生命",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "outside"
   },
   {
@@ -2186,7 +1841,7 @@
     "venue": "豊橋市総合体育館",
     "opponent": "アイシン ウィングス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -2201,7 +1856,7 @@
     "venue": "クラサスドーム大分（旧レゾナックドーム） (大分県)",
     "opponent": "東芝ブレイブルーパス武蔵",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -2216,7 +1871,7 @@
     "venue": "パークアリーナ小牧【ユニ：WHITE(RED)】",
     "opponent": "アリーザ愛知",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
   },
   {
@@ -2231,7 +1886,7 @@
     "venue": "静岡市中央体育館",
     "opponent": "静岡",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -2246,22 +1901,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "A東京",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第24節",
-    "date": "2027-03-06",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "浦和レッズ",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -2271,12 +1911,12 @@
     "competition": "第25節",
     "date": "2027-03-06",
     "weekday": "土",
-    "time": null,
+    "time": "14:00",
     "homeAway": "home",
     "venue": "レモンＳ",
     "opponent": "徳島ヴォルティス",
     "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "kanagawa"
   },
   {
@@ -2291,7 +1931,7 @@
     "venue": "横須賀アリーナ",
     "opponent": "トヨタ自動車 アンテロープス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "kanagawa"
   },
   {
@@ -2306,8 +1946,23 @@
     "venue": "MUFGスタジアム",
     "opponent": "東京ヴェルディ",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "outside"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第24節",
+    "date": "2027-03-06",
+    "weekday": "土",
+    "time": "15:00",
+    "homeAway": "home",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "浦和レッズ",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜エクセレンス",
@@ -2321,7 +1976,7 @@
     "venue": "横浜武道館",
     "opponent": "岩手",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -2336,7 +1991,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "群馬",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -2351,7 +2006,7 @@
     "venue": "富士宮市民体育館",
     "opponent": "富山ドリームス",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -2366,7 +2021,7 @@
     "venue": "横須賀アリーナ",
     "opponent": "トヨタ自動車 アンテロープス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "kanagawa"
   },
   {
@@ -2381,7 +2036,7 @@
     "venue": "名古屋金城ふ頭アリーナ",
     "opponent": "トップ",
     "sourceUrl": "https://tleague.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:42.870Z",
+    "fetchedAt": "2026-12-14T07:21:31.360Z",
     "region": "outside"
   },
   {
@@ -2396,7 +2051,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "A東京",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -2411,7 +2066,7 @@
     "venue": "横浜武道館",
     "opponent": "岩手",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -2426,7 +2081,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "群馬",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -2436,12 +2091,12 @@
     "competition": "明治安田J1　第25節",
     "date": "2027-03-10",
     "weekday": "水",
-    "time": null,
+    "time": "19:00",
     "homeAway": "away",
     "venue": "JFE晴れの国スタジアム",
     "opponent": "ファジアーノ岡山",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "outside"
   },
   {
@@ -2451,12 +2106,12 @@
     "competition": "2026/27明治安田J1リーグ 第25節",
     "date": "2027-03-10",
     "weekday": "水",
-    "time": null,
+    "time": "19:00",
     "homeAway": "away",
     "venue": "IAIスタジアム日本平",
     "opponent": "清水エスパルス",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
   },
   {
@@ -2471,7 +2126,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "安芸高田わくながハンドボールクラブ",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "kanagawa"
   },
   {
@@ -2486,7 +2141,7 @@
     "venue": "アダストリアみとアリーナ",
     "opponent": "茨城",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -2501,7 +2156,7 @@
     "venue": "秩父宮ラグビー場 (東京都)",
     "opponent": "浦安D-Rocks",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -2516,22 +2171,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "秋田",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第26節",
-    "date": "2027-03-13",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "アビスパ福岡",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -2546,7 +2186,7 @@
     "venue": "サンガスタジアム by KYOCERA",
     "opponent": "京都サンガF.C.",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
   },
   {
@@ -2556,12 +2196,12 @@
     "competition": "第26節",
     "date": "2027-03-13",
     "weekday": "土",
-    "time": null,
+    "time": "14:00",
     "homeAway": "home",
     "venue": "レモンＳ",
     "opponent": "ＲＢ大宮アルディージャ",
     "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "kanagawa"
   },
   {
@@ -2576,7 +2216,7 @@
     "venue": "静岡県武道館",
     "opponent": "シャンソン化粧品 シャンソン Vマジック",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -2591,7 +2231,7 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：RED(WHITE)】",
     "opponent": "群馬グリーンウイングス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "kanagawa"
   },
   {
@@ -2606,7 +2246,7 @@
     "venue": "横浜武道館",
     "opponent": "東京U",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -2621,7 +2261,7 @@
     "venue": "TOYOTA ARENA TOKYO",
     "opponent": "A東京",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -2636,7 +2276,22 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：WHITE(RED)】",
     "opponent": "群馬グリーンウイングス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第26節",
+    "date": "2027-03-14",
+    "weekday": "日",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "アビスパ福岡",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "kanagawa"
   },
   {
@@ -2651,7 +2306,7 @@
     "venue": "静岡県武道館",
     "opponent": "シャンソン化粧品 シャンソン Vマジック",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-06T23:52:49.988Z",
+    "fetchedAt": "2026-12-14T07:21:44.218Z",
     "region": "outside"
   },
   {
@@ -2666,7 +2321,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "秋田",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -2681,7 +2336,7 @@
     "venue": "横浜武道館",
     "opponent": "東京U",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -2696,7 +2351,7 @@
     "venue": "TOYOTA ARENA TOKYO",
     "opponent": "A東京",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -2706,12 +2361,12 @@
     "competition": "第27節",
     "date": "2027-03-17",
     "weekday": "水",
-    "time": null,
+    "time": "19:00",
     "homeAway": "away",
     "venue": "デンカＳ",
     "opponent": "アルビレックス新潟",
     "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "outside"
   },
   {
@@ -2726,7 +2381,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "東京SR",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -2741,7 +2396,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "北海道",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -2756,7 +2411,7 @@
     "venue": "シティホールプラザ アオーレ長岡",
     "opponent": "新潟",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -2771,53 +2426,8 @@
     "venue": "ゼビオアリーナ仙台",
     "opponent": "仙台",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第27節",
-    "date": "2027-03-20",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "浦和レッズ",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第27節",
-    "date": "2027-03-20",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "FC東京",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第28節",
-    "date": "2027-03-20",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "away",
-    "venue": "ニッパツ",
-    "opponent": "横浜ＦＣ",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
-    "region": "kanagawa"
   },
   {
     "team": "横浜キヤノンイーグルス",
@@ -2831,7 +2441,7 @@
     "venue": "秩父宮ラグビー場 (東京都)",
     "opponent": "クボタスピアーズ船橋・東京ベイ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -2846,8 +2456,38 @@
     "venue": "草津市滋賀トヨタアリーナ【ユニ：RED(WHITE)】",
     "opponent": "東レアローズ滋賀",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第27節",
+    "date": "2027-03-20",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "浦和レッズ",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第27節",
+    "date": "2027-03-20",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "FC東京",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜エクセレンス",
@@ -2861,7 +2501,7 @@
     "venue": "OKBぎふ清流アリーナ",
     "opponent": "岐阜",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -2876,7 +2516,7 @@
     "venue": "IGアリーナ",
     "opponent": "名古屋D",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -2891,8 +2531,23 @@
     "venue": "草津市滋賀トヨタアリーナ【ユニ：RED(WHITE)】",
     "opponent": "東レアローズ滋賀",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "outside"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第28節",
+    "date": "2027-03-21",
+    "weekday": null,
+    "time": "14:00",
+    "homeAway": "away",
+    "venue": "ニッパツ",
+    "opponent": "横浜ＦＣ",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
+    "region": "kanagawa"
   },
   {
     "team": "川崎ブレイブサンダース",
@@ -2906,7 +2561,7 @@
     "venue": "ゼビオアリーナ仙台",
     "opponent": "仙台",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -2921,7 +2576,7 @@
     "venue": "OKBぎふ清流アリーナ",
     "opponent": "岐阜",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
   },
   {
@@ -2936,7 +2591,7 @@
     "venue": "IGアリーナ",
     "opponent": "名古屋D",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -2951,7 +2606,7 @@
     "venue": "吉野ヶ里町文化体育館",
     "opponent": "レッドトルネード佐賀",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -2966,23 +2621,8 @@
     "venue": "滋賀ダイハツアリーナ",
     "opponent": "滋賀",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第29節",
-    "date": "2027-03-27",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "home",
-    "venue": "レモンＳ",
-    "opponent": "北海道コンサドーレ札幌",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
-    "region": "kanagawa"
   },
   {
     "team": "横浜エクセレンス",
@@ -2996,7 +2636,22 @@
     "venue": "横浜BUNTAI",
     "opponent": "福井",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第29節",
+    "date": "2027-03-27",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "レモンＳ",
+    "opponent": "北海道コンサドーレ札幌",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "kanagawa"
   },
   {
@@ -3011,7 +2666,7 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：RED(WHITE)】",
     "opponent": "埼玉上尾メディックス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "kanagawa"
   },
   {
@@ -3026,7 +2681,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "福井",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -3041,7 +2696,7 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "豊田合成ブルーファルコン名古屋",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -3056,7 +2711,7 @@
     "venue": "秩父宮ラグビー場 (東京都)",
     "opponent": "ブラックラムズ東京",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -3071,7 +2726,7 @@
     "venue": "東急ドレッセとどろきアリーナ【ユニ：RED(WHITE)】",
     "opponent": "埼玉上尾メディックス",
     "sourceUrl": "https://red.necrockets.net/match/schedule/",
-    "fetchedAt": "2026-12-06T23:52:41.960Z",
+    "fetchedAt": "2026-12-14T07:21:30.199Z",
     "region": "kanagawa"
   },
   {
@@ -3086,7 +2741,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "琉球",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -3101,7 +2756,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "三河",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -3116,52 +2771,22 @@
     "venue": "横浜BUNTAI",
     "opponent": "富山",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第28節",
-    "date": "2027-04-03",
-    "weekday": null,
-    "time": null,
-    "homeAway": "away",
-    "venue": "メルカリスタジアム",
-    "opponent": "鹿島アントラーズ",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "outside"
   },
   {
     "team": "川崎フロンターレ",
     "sport": "soccer",
     "league": "J1",
     "competition": "2026/27明治安田J1リーグ 第28節",
-    "date": "2027-04-03",
-    "weekday": null,
-    "time": null,
+    "date": "2027-04-02",
+    "weekday": "金",
+    "time": "19:00",
     "homeAway": "away",
     "venue": "パナソニック スタジアム 吹田",
     "opponent": "ガンバ大阪",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "outside"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第30節",
-    "date": "2027-04-03",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "away",
-    "venue": "ハワスタ",
-    "opponent": "いわきＦＣ",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
   },
   {
@@ -3176,7 +2801,7 @@
     "venue": "ホワイトリング",
     "opponent": "信州",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -3191,8 +2816,38 @@
     "venue": "日産スタジアム (神奈川県)",
     "opponent": "三菱重工相模原ダイナボアーズ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "kanagawa"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第28節",
+    "date": "2027-04-04",
+    "weekday": "日",
+    "time": "15:00",
+    "homeAway": "away",
+    "venue": "メルカリスタジアム",
+    "opponent": "鹿島アントラーズ",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "outside"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第30節",
+    "date": "2027-04-04",
+    "weekday": "日",
+    "time": "15:00",
+    "homeAway": "away",
+    "venue": "ハワスタ",
+    "opponent": "いわきＦＣ",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
+    "region": "outside"
   },
   {
     "team": "横浜ビー・コルセアーズ",
@@ -3206,7 +2861,7 @@
     "venue": "SAGAアリーナ",
     "opponent": "佐賀",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -3221,7 +2876,7 @@
     "venue": "豊橋市総合体育館",
     "opponent": "三遠",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -3236,7 +2891,7 @@
     "venue": "調整中",
     "opponent": "三河",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "unknown"
   },
   {
@@ -3251,52 +2906,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "富山",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第29節",
-    "date": "2027-04-10",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "サンフレッチェ広島",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第29節",
-    "date": "2027-04-10",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "V・ファーレン長崎",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第31節",
-    "date": "2027-04-10",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "home",
-    "venue": "レモンＳ",
-    "opponent": "藤枝ＭＹＦＣ",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -3311,7 +2921,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "茨城",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -3326,7 +2936,7 @@
     "venue": "横浜アリーナ",
     "opponent": "金沢",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -3341,8 +2951,53 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "福井永平寺ブルーサンダー",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第29節",
+    "date": "2027-04-10",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "サンフレッチェ広島",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第31節",
+    "date": "2027-04-10",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "レモンＳ",
+    "opponent": "藤枝ＭＹＦＣ",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第29節",
+    "date": "2027-04-10",
+    "weekday": "土",
+    "time": "15:00",
+    "homeAway": "home",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "V・ファーレン長崎",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜ビー・コルセアーズ",
@@ -3356,7 +3011,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "茨城",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -3371,7 +3026,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "富山",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -3386,7 +3041,7 @@
     "venue": "横浜アリーナ",
     "opponent": "金沢",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "kanagawa"
   },
   {
@@ -3401,7 +3056,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "広島",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -3416,7 +3071,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "宇都宮",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -3431,52 +3086,7 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "大同フェニックス東海",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第30節",
-    "date": "2027-04-17",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "柏レイソル",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第30節",
-    "date": "2027-04-17",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "東京ヴェルディ",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第32節",
-    "date": "2027-04-17",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "away",
-    "venue": "ソユスタ",
-    "opponent": "ブラウブリッツ秋田",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -3491,7 +3101,7 @@
     "venue": "ヤマハスタジアム (静岡県)",
     "opponent": "ヤマハ静岡ブルーレヴズ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -3506,8 +3116,38 @@
     "venue": "バタフライアリーナ所沢(所沢市民体育館)",
     "opponent": "埼玉",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
     "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第30節",
+    "date": "2027-04-17",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "柏レイソル",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第30節",
+    "date": "2027-04-17",
+    "weekday": "土",
+    "time": "17:00",
+    "homeAway": "home",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "東京ヴェルディ",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜エクセレンス",
@@ -3521,7 +3161,22 @@
     "venue": "バタフライアリーナ所沢(所沢市民体育館)",
     "opponent": "埼玉",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
+    "region": "outside"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第32節",
+    "date": "2027-04-18",
+    "weekday": "日",
+    "time": "14:00",
+    "homeAway": "away",
+    "venue": "ソユスタ",
+    "opponent": "ブラウブリッツ秋田",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "outside"
   },
   {
@@ -3536,7 +3191,7 @@
     "venue": "TOYOTA ARENA TOKYO",
     "opponent": "A東京",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -3551,7 +3206,7 @@
     "venue": "沖縄サントリーアリーナ",
     "opponent": "琉球",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -3566,52 +3221,7 @@
     "venue": "TOYOTA ARENA TOKYO",
     "opponent": "東京SR",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
-    "region": "outside"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第31節",
-    "date": "2027-04-24",
-    "weekday": null,
-    "time": null,
-    "homeAway": "away",
-    "venue": "味の素スタジアム",
-    "opponent": "FC東京",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "outside"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第31節",
-    "date": "2027-04-24",
-    "weekday": null,
-    "time": null,
-    "homeAway": "away",
-    "venue": "未定",
-    "opponent": "名古屋グランパス",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
-    "region": "unknown"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第33節",
-    "date": "2027-04-24",
-    "weekday": "土",
-    "time": null,
-    "homeAway": "away",
-    "venue": "ＣＦＳ",
-    "opponent": "栃木シティ",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -3626,7 +3236,7 @@
     "venue": "東京都内 (東京都)",
     "opponent": "栃木ホンダヒート",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -3641,7 +3251,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "群馬",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -3656,7 +3266,37 @@
     "venue": "シティホールプラザ アオーレ長岡",
     "opponent": "新潟",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
+    "region": "outside"
+  },
+  {
+    "team": "湘南ベルマーレ",
+    "sport": "soccer",
+    "league": "J2",
+    "competition": "第33節",
+    "date": "2027-04-24",
+    "weekday": "土",
+    "time": "14:00",
+    "homeAway": "away",
+    "venue": "ＣＦＳ",
+    "opponent": "栃木シティ",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
+    "region": "outside"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第31節",
+    "date": "2027-04-24",
+    "weekday": "土",
+    "time": "15:00",
+    "homeAway": "away",
+    "venue": "パロマ瑞穂スタジアム",
+    "opponent": "名古屋グランパス",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
   },
   {
@@ -3671,7 +3311,7 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "アルバモス大阪高石",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -3686,7 +3326,7 @@
     "venue": "横浜BUNTAI",
     "opponent": "群馬",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "kanagawa"
   },
   {
@@ -3701,7 +3341,7 @@
     "venue": "TOYOTA ARENA TOKYO",
     "opponent": "東京SR",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -3716,7 +3356,22 @@
     "venue": "シティホールプラザ アオーレ長岡",
     "opponent": "新潟",
     "sourceUrl": "https://yokohama-ex.jp/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:46.240Z",
+    "fetchedAt": "2026-12-14T07:21:40.414Z",
+    "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第31節",
+    "date": "2027-04-25",
+    "weekday": "日",
+    "time": "15:00",
+    "homeAway": "away",
+    "venue": "味の素スタジアム",
+    "opponent": "FC東京",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "outside"
   },
   {
@@ -3731,7 +3386,7 @@
     "venue": "IGアリーナ",
     "opponent": "三河",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -3746,7 +3401,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "大阪",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -3756,27 +3411,12 @@
     "competition": "明治安田J1　第32節",
     "date": "2027-04-29",
     "weekday": "木",
-    "time": null,
+    "time": "13:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "名古屋グランパス",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第32節",
-    "date": "2027-04-29",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "水戸ホーリーホック",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "kanagawa"
   },
   {
@@ -3786,12 +3426,27 @@
     "competition": "第34節",
     "date": "2027-04-29",
     "weekday": null,
-    "time": null,
+    "time": "14:00",
     "homeAway": "home",
     "venue": "レモンＳ",
     "opponent": "大分トリニータ",
     "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第32節",
+    "date": "2027-04-29",
+    "weekday": null,
+    "time": "16:00",
+    "homeAway": "home",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "水戸ホーリーホック",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "kanagawa"
   },
   {
@@ -3806,7 +3461,7 @@
     "venue": "オープンハウスアリーナ太田",
     "opponent": "群馬",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "outside"
   },
   {
@@ -3821,7 +3476,7 @@
     "venue": "東京都内 (東京都)",
     "opponent": "東京サンゴリアス",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
@@ -3836,7 +3491,7 @@
     "venue": "豊橋市総合体育館",
     "opponent": "三遠",
     "sourceUrl": "https://b-corsairs.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.524Z",
+    "fetchedAt": "2026-12-14T07:21:34.927Z",
     "region": "outside"
   },
   {
@@ -3851,7 +3506,7 @@
     "venue": "ひがしんアリーナ（墨田区総合体育館）",
     "opponent": "ジークスター東京",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
   },
   {
@@ -3866,7 +3521,7 @@
     "venue": "東急ドレッセとどろきアリーナ",
     "opponent": "三河",
     "sourceUrl": "https://kawasaki-bravethunders.com/schedule/list/?year=2026&month=all",
-    "fetchedAt": "2026-12-06T23:52:45.888Z",
+    "fetchedAt": "2026-12-14T07:21:40.171Z",
     "region": "kanagawa"
   },
   {
@@ -3874,14 +3529,14 @@
     "sport": "soccer",
     "league": "J1",
     "competition": "明治安田J1　第33節",
-    "date": "2027-05-03",
-    "weekday": null,
-    "time": null,
+    "date": "2027-05-04",
+    "weekday": "火",
+    "time": "13:00",
     "homeAway": "away",
     "venue": "PEACE STADIUM Connected by SoftBank",
     "opponent": "V･ファーレン長崎",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "outside"
   },
   {
@@ -3889,14 +3544,14 @@
     "sport": "soccer",
     "league": "J1",
     "competition": "2026/27明治安田J1リーグ 第33節",
-    "date": "2027-05-03",
+    "date": "2027-05-04",
     "weekday": null,
-    "time": null,
+    "time": "13:55",
     "homeAway": "away",
     "venue": "JFE晴れの国スタジアム",
     "opponent": "ファジアーノ岡山",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
   },
   {
@@ -3904,30 +3559,15 @@
     "sport": "soccer",
     "league": "J2",
     "competition": "第35節",
-    "date": "2027-05-03",
+    "date": "2027-05-04",
     "weekday": null,
-    "time": null,
+    "time": "14:00",
     "homeAway": "away",
     "venue": "ＮＤスタ",
     "opponent": "モンテディオ山形",
     "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "outside"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第34節",
-    "date": "2027-05-09",
-    "weekday": "日",
-    "time": null,
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "ガンバ大阪",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
   },
   {
     "team": "川崎フロンターレ",
@@ -3941,23 +3581,8 @@
     "venue": "メルカリスタジアム",
     "opponent": "鹿島アントラーズ",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
-  },
-  {
-    "team": "湘南ベルマーレ",
-    "sport": "soccer",
-    "league": "J2",
-    "competition": "第36節",
-    "date": "2027-05-09",
-    "weekday": "日",
-    "time": null,
-    "homeAway": "home",
-    "venue": "レモンＳ",
-    "opponent": "テゲバジャーロ宮崎",
-    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
-    "region": "kanagawa"
   },
   {
     "team": "横浜キヤノンイーグルス",
@@ -3971,37 +3596,37 @@
     "venue": "東京都内 (東京都)",
     "opponent": "埼玉ワイルドナイツ",
     "sourceUrl": "https://league-one.jp/schedule/",
-    "fetchedAt": "2026-12-06T23:52:44.671Z",
+    "fetchedAt": "2026-12-14T07:21:33.925Z",
     "region": "outside"
   },
   {
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
-    "competition": "明治安田J1　第35節",
-    "date": "2027-05-15",
-    "weekday": null,
-    "time": null,
-    "homeAway": "away",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "川崎フロンターレ",
+    "competition": "明治安田J1　第34節",
+    "date": "2027-05-09",
+    "weekday": "日",
+    "time": "14:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "ガンバ大阪",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "kanagawa"
   },
   {
-    "team": "川崎フロンターレ",
+    "team": "湘南ベルマーレ",
     "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第35節",
-    "date": "2027-05-15",
-    "weekday": null,
-    "time": null,
+    "league": "J2",
+    "competition": "第36節",
+    "date": "2027-05-09",
+    "weekday": "日",
+    "time": "14:00",
     "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "横浜F・マリノス",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "venue": "レモンＳ",
+    "opponent": "テゲバジャーロ宮崎",
+    "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "kanagawa"
   },
   {
@@ -4011,13 +3636,13 @@
     "competition": "第37節",
     "date": "2027-05-15",
     "weekday": "土",
-    "time": null,
+    "time": "14:00",
     "homeAway": "away",
-    "venue": "未定",
+    "venue": "駅スタ",
     "opponent": "サガン鳥栖",
     "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
-    "region": "unknown"
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
+    "region": "outside"
   },
   {
     "team": "アースフレンズBM東京・神奈川",
@@ -4031,8 +3656,38 @@
     "venue": "EBARA WAVE アリーナおおた（大田区総合体育館）",
     "opponent": "ゴールデンウルヴス福岡",
     "sourceUrl": "https://leagueh.jp/team/earthfriends/",
-    "fetchedAt": "2026-12-06T23:52:44.029Z",
+    "fetchedAt": "2026-12-14T07:21:33.091Z",
     "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第35節",
+    "date": "2027-05-16",
+    "weekday": "日",
+    "time": "17:00",
+    "homeAway": "away",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "川崎フロンターレ",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
+  },
+  {
+    "team": "川崎フロンターレ",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "2026/27明治安田J1リーグ 第35節",
+    "date": "2027-05-16",
+    "weekday": "日",
+    "time": "17:00",
+    "homeAway": "home",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "横浜F・マリノス",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜F・マリノス",
@@ -4040,28 +3695,13 @@
     "league": "J1",
     "competition": "明治安田J1　第36節",
     "date": "2027-05-22",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "16:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "清水エスパルス",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
-    "region": "kanagawa"
-  },
-  {
-    "team": "川崎フロンターレ",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "2026/27明治安田J1リーグ 第36節",
-    "date": "2027-05-22",
-    "weekday": null,
-    "time": null,
-    "homeAway": "home",
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "セレッソ大阪",
-    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "kanagawa"
   },
   {
@@ -4071,27 +3711,27 @@
     "competition": "第38節",
     "date": "2027-05-23",
     "weekday": "日",
-    "time": null,
+    "time": "14:00",
     "homeAway": "home",
     "venue": "レモンＳ",
     "opponent": "ジュビロ磐田",
     "sourceUrl": "https://www.bellmare.co.jp/fixtures_2026_27",
-    "fetchedAt": "2026-12-06T23:52:40.676Z",
+    "fetchedAt": "2026-12-14T07:21:28.467Z",
     "region": "kanagawa"
   },
   {
-    "team": "横浜F・マリノス",
+    "team": "川崎フロンターレ",
     "sport": "soccer",
     "league": "J1",
-    "competition": "明治安田J1　第37節",
-    "date": "2027-05-29",
-    "weekday": null,
-    "time": null,
+    "competition": "2026/27明治安田J1リーグ 第36節",
+    "date": "2027-05-23",
+    "weekday": "日",
+    "time": "17:00",
     "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "ジェフユナイテッド千葉",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "venue": "Uvanceとどろきスタジアム by Fujitsu",
+    "opponent": "セレッソ大阪",
+    "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "kanagawa"
   },
   {
@@ -4100,14 +3740,29 @@
     "league": "J1",
     "competition": "2026/27明治安田J1リーグ 第37節",
     "date": "2027-05-29",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "16:00",
     "homeAway": "away",
     "venue": "ベスト電器スタジアム",
     "opponent": "アビスパ福岡",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "outside"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "明治安田J1　第37節",
+    "date": "2027-05-29",
+    "weekday": "土",
+    "time": "18:00",
+    "homeAway": "home",
+    "venue": "日産スタジアム",
+    "opponent": "ジェフユナイテッド千葉",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
+    "region": "kanagawa"
   },
   {
     "team": "横浜F・マリノス",
@@ -4116,12 +3771,12 @@
     "competition": "明治安田J1　第38節",
     "date": "2027-06-06",
     "weekday": "日",
-    "time": null,
+    "time": "14:00",
     "homeAway": "away",
     "venue": "水戸信用金庫スタジアム",
     "opponent": "水戸ホーリーホック",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z",
+    "fetchedAt": "2026-12-14T07:21:26.179Z",
     "region": "outside"
   },
   {
@@ -4131,12 +3786,12 @@
     "competition": "2026/27明治安田J1リーグ 第38節",
     "date": "2027-06-06",
     "weekday": "日",
-    "time": null,
+    "time": "14:00",
     "homeAway": "home",
     "venue": "Uvanceとどろきスタジアム by Fujitsu",
     "opponent": "サンフレッチェ広島",
     "sourceUrl": "https://www.frontale.co.jp/schedule/all_games.html",
-    "fetchedAt": "2026-12-06T23:52:38.552Z",
+    "fetchedAt": "2026-12-14T07:21:26.222Z",
     "region": "kanagawa"
   }
 ]

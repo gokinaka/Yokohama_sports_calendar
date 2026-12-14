@@ -3,34 +3,6 @@
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
-    "competition": "天皇杯　ラウンド16（4回戦）",
-    "date": "2026-12-09",
-    "weekday": "水",
-    "time": "19:00",
-    "homeAway": null,
-    "venue": "Uvanceとどろきスタジアム by Fujitsu",
-    "opponent": "川崎フロンターレ",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
-    "competition": "明治安田J1　第19節",
-    "date": "2026-12-13",
-    "weekday": "日",
-    "time": "13:00",
-    "homeAway": "home",
-    "venue": "日産スタジアム",
-    "opponent": "V･ファーレン長崎",
-    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
-  },
-  {
-    "team": "横浜F・マリノス",
-    "sport": "soccer",
-    "league": "J1",
     "competition": "明治安田J1　第20節",
     "date": "2026-12-19",
     "weekday": "土",
@@ -39,7 +11,21 @@
     "venue": "ノエビアスタジアム神戸",
     "opponent": "ヴィッセル神戸",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
+  },
+  {
+    "team": "横浜F・マリノス",
+    "sport": "soccer",
+    "league": "J1",
+    "competition": "天皇杯　準々決勝",
+    "date": "2026-12-23",
+    "weekday": "水",
+    "time": "19:00",
+    "homeAway": null,
+    "venue": "ニッパツ三ツ沢球技場",
+    "opponent": "横浜FC",
+    "sourceUrl": "https://www.f-marinos.com/matches/schedule",
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -47,27 +33,27 @@
     "league": "J1",
     "competition": "明治安田J1　第21節",
     "date": "2027-02-13",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "13:00",
     "homeAway": "away",
     "venue": "サンガスタジアム by KYOCERA",
     "opponent": "京都サンガF.C.",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
     "competition": "明治安田J1　第22節",
-    "date": "2027-02-20",
-    "weekday": null,
-    "time": null,
+    "date": "2027-02-21",
+    "weekday": "日",
+    "time": "14:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "FC町田ゼルビア",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -75,13 +61,13 @@
     "league": "J1",
     "competition": "明治安田J1　第23節",
     "date": "2027-02-27",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "15:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "セレッソ大阪",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -95,7 +81,7 @@
     "venue": "MUFGスタジアム",
     "opponent": "東京ヴェルディ",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -104,26 +90,26 @@
     "competition": "明治安田J1　第25節",
     "date": "2027-03-10",
     "weekday": "水",
-    "time": null,
+    "time": "19:00",
     "homeAway": "away",
     "venue": "JFE晴れの国スタジアム",
     "opponent": "ファジアーノ岡山",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
     "competition": "明治安田J1　第26節",
-    "date": "2027-03-13",
-    "weekday": null,
-    "time": null,
+    "date": "2027-03-14",
+    "weekday": "日",
+    "time": "14:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "アビスパ福岡",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -131,27 +117,27 @@
     "league": "J1",
     "competition": "明治安田J1　第27節",
     "date": "2027-03-20",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "14:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "浦和レッズ",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
     "competition": "明治安田J1　第28節",
-    "date": "2027-04-03",
-    "weekday": null,
-    "time": null,
+    "date": "2027-04-04",
+    "weekday": "日",
+    "time": "15:00",
     "homeAway": "away",
     "venue": "メルカリスタジアム",
     "opponent": "鹿島アントラーズ",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -159,13 +145,13 @@
     "league": "J1",
     "competition": "明治安田J1　第29節",
     "date": "2027-04-10",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "14:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "サンフレッチェ広島",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -173,27 +159,27 @@
     "league": "J1",
     "competition": "明治安田J1　第30節",
     "date": "2027-04-17",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "14:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "柏レイソル",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
     "competition": "明治安田J1　第31節",
-    "date": "2027-04-24",
-    "weekday": null,
-    "time": null,
+    "date": "2027-04-25",
+    "weekday": "日",
+    "time": "15:00",
     "homeAway": "away",
     "venue": "味の素スタジアム",
     "opponent": "FC東京",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -202,26 +188,26 @@
     "competition": "明治安田J1　第32節",
     "date": "2027-04-29",
     "weekday": "木",
-    "time": null,
+    "time": "13:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "名古屋グランパス",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
     "competition": "明治安田J1　第33節",
-    "date": "2027-05-03",
-    "weekday": null,
-    "time": null,
+    "date": "2027-05-04",
+    "weekday": "火",
+    "time": "13:00",
     "homeAway": "away",
     "venue": "PEACE STADIUM Connected by SoftBank",
     "opponent": "V･ファーレン長崎",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -230,26 +216,26 @@
     "competition": "明治安田J1　第34節",
     "date": "2027-05-09",
     "weekday": "日",
-    "time": null,
+    "time": "14:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "ガンバ大阪",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
     "sport": "soccer",
     "league": "J1",
     "competition": "明治安田J1　第35節",
-    "date": "2027-05-15",
-    "weekday": null,
-    "time": null,
+    "date": "2027-05-16",
+    "weekday": "日",
+    "time": "17:00",
     "homeAway": "away",
     "venue": "Uvanceとどろきスタジアム by Fujitsu",
     "opponent": "川崎フロンターレ",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -257,13 +243,13 @@
     "league": "J1",
     "competition": "明治安田J1　第36節",
     "date": "2027-05-22",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "16:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "清水エスパルス",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -271,13 +257,13 @@
     "league": "J1",
     "competition": "明治安田J1　第37節",
     "date": "2027-05-29",
-    "weekday": null,
-    "time": null,
+    "weekday": "土",
+    "time": "18:00",
     "homeAway": "home",
     "venue": "日産スタジアム",
     "opponent": "ジェフユナイテッド千葉",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   },
   {
     "team": "横浜F・マリノス",
@@ -286,11 +272,11 @@
     "competition": "明治安田J1　第38節",
     "date": "2027-06-06",
     "weekday": "日",
-    "time": null,
+    "time": "14:00",
     "homeAway": "away",
     "venue": "水戸信用金庫スタジアム",
     "opponent": "水戸ホーリーホック",
     "sourceUrl": "https://www.f-marinos.com/matches/schedule",
-    "fetchedAt": "2026-12-06T23:52:38.509Z"
+    "fetchedAt": "2026-12-14T07:21:26.179Z"
   }
 ]
