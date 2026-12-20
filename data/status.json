@@ -1,23 +1,23 @@
 {
-  "builtAt": "2026-12-14T07:21:52.611Z",
+  "builtAt": "2026-12-20T21:02:56.025Z",
   "teams": [
     {
       "team": "横浜F・マリノス",
       "sport": "soccer",
       "league": "J1",
-      "total": 20,
-      "upcoming": 20,
+      "total": 19,
+      "upcoming": 19,
       "latestDate": "2027-06-06",
-      "fetchedAt": "2026-12-14T07:21:26.179Z"
+      "fetchedAt": "2026-12-20T21:02:27.136Z"
     },
     {
       "team": "川崎フロンターレ",
       "sport": "soccer",
       "league": "J1",
       "total": 46,
-      "upcoming": 19,
+      "upcoming": 18,
       "latestDate": "2027-06-06",
-      "fetchedAt": "2026-12-14T07:21:26.222Z"
+      "fetchedAt": "2026-12-20T21:02:27.166Z"
     },
     {
       "team": "横浜FC",
@@ -26,7 +26,7 @@
       "total": 1,
       "upcoming": 0,
       "latestDate": "2026-08-16",
-      "fetchedAt": "2026-12-14T07:21:27.452Z"
+      "fetchedAt": "2026-12-20T21:02:27.979Z"
     },
     {
       "team": "湘南ベルマーレ",
@@ -35,7 +35,7 @@
       "total": 41,
       "upcoming": 16,
       "latestDate": "2027-05-23",
-      "fetchedAt": "2026-12-14T07:21:28.467Z"
+      "fetchedAt": "2026-12-20T21:02:29.041Z"
     },
     {
       "team": "横浜DeNAベイスターズ",
@@ -50,73 +50,73 @@
       "team": "NECレッドロケッツ川崎",
       "sport": "volleyball",
       "league": "SVリーグ",
-      "total": 24,
-      "upcoming": 24,
+      "total": 22,
+      "upcoming": 22,
       "latestDate": "2027-03-28",
-      "fetchedAt": "2026-12-14T07:21:30.199Z"
+      "fetchedAt": "2026-12-20T21:02:30.361Z"
     },
     {
       "team": "木下アビエル神奈川",
       "sport": "tabletennis",
       "league": "ノジマTリーグ",
       "total": 25,
-      "upcoming": 10,
+      "upcoming": 9,
       "latestDate": "2027-03-07",
-      "fetchedAt": "2026-12-14T07:21:31.360Z"
+      "fetchedAt": "2026-12-20T21:02:31.395Z"
     },
     {
       "team": "アースフレンズBM東京・神奈川",
       "sport": "handball",
       "league": "リーグH",
       "total": 25,
-      "upcoming": 16,
+      "upcoming": 14,
       "latestDate": "2027-05-15",
-      "fetchedAt": "2026-12-14T07:21:33.091Z"
+      "fetchedAt": "2026-12-20T21:02:32.744Z"
     },
     {
       "team": "横浜キヤノンイーグルス",
       "sport": "rugby",
       "league": "リーグワン",
       "total": 18,
-      "upcoming": 17,
+      "upcoming": 16,
       "latestDate": "2027-05-09",
-      "fetchedAt": "2026-12-14T07:21:33.925Z"
+      "fetchedAt": "2026-12-20T21:02:33.489Z"
     },
     {
       "team": "横浜ビー・コルセアーズ",
       "sport": "basketball",
       "league": "B.LEAGUE PREMIER",
-      "total": 37,
-      "upcoming": 37,
+      "total": 34,
+      "upcoming": 34,
       "latestDate": "2027-05-01",
-      "fetchedAt": "2026-12-14T07:21:34.927Z"
+      "fetchedAt": "2026-12-20T21:02:34.403Z"
     },
     {
       "team": "川崎ブレイブサンダース",
       "sport": "basketball",
       "league": "B.LEAGUE PREMIER",
-      "total": 38,
-      "upcoming": 38,
+      "total": 36,
+      "upcoming": 36,
       "latestDate": "2027-05-02",
-      "fetchedAt": "2026-12-14T07:21:40.171Z"
+      "fetchedAt": "2026-12-20T21:02:40.229Z"
     },
     {
       "team": "横浜エクセレンス",
       "sport": "basketball",
       "league": "B.LEAGUE ONE",
-      "total": 35,
-      "upcoming": 35,
+      "total": 33,
+      "upcoming": 33,
       "latestDate": "2027-04-25",
-      "fetchedAt": "2026-12-14T07:21:40.414Z"
+      "fetchedAt": "2026-12-20T21:02:40.646Z"
     },
     {
       "team": "富士通レッドウェーブ",
       "sport": "basketball",
       "league": "Wリーグ",
-      "total": 21,
-      "upcoming": 21,
+      "total": 19,
+      "upcoming": 19,
       "latestDate": "2027-03-14",
-      "fetchedAt": "2026-12-14T07:21:44.218Z"
+      "fetchedAt": "2026-12-20T21:02:44.146Z"
     }
   ]
 }
