@@ -3,34 +3,6 @@
     "team": "富士通レッドウェーブ",
     "sport": "basketball",
     "league": "Wリーグ",
-    "competition": "大樹生命Wリーグ2026-27 レギュラーシーズン 第9週 GAME 1",
-    "date": "2026-12-26",
-    "weekday": "土",
-    "time": "14:00",
-    "homeAway": null,
-    "venue": "かみす防災アリーナ",
-    "opponent": "ＥＮＥＯＳサンフラワーズ",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
-  },
-  {
-    "team": "富士通レッドウェーブ",
-    "sport": "basketball",
-    "league": "Wリーグ",
-    "competition": "大樹生命Wリーグ2026-27 レギュラーシーズン 第9週 GAME 2",
-    "date": "2026-12-27",
-    "weekday": "日",
-    "time": "14:00",
-    "homeAway": null,
-    "venue": "かみす防災アリーナ",
-    "opponent": "ＥＮＥＯＳサンフラワーズ",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
-  },
-  {
-    "team": "富士通レッドウェーブ",
-    "sport": "basketball",
-    "league": "Wリーグ",
     "competition": "第93回皇后杯 全日本バスケットボール選手権大会",
     "date": "2027-01-05",
     "weekday": "火",
@@ -39,7 +11,7 @@
     "venue": "駒沢体育館 Aコート",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -53,7 +25,7 @@
     "venue": "国立代々木競技場第二体育館",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -67,7 +39,7 @@
     "venue": "国立代々木競技場第二体育館",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -81,7 +53,7 @@
     "venue": "国立代々木競技場第一体育館",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -95,7 +67,7 @@
     "venue": "横浜武道館",
     "opponent": "トヨタ自動車 アンテロープス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -109,7 +81,7 @@
     "venue": "横浜武道館",
     "opponent": "デンソー アイリス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -123,7 +95,7 @@
     "venue": "横浜武道館",
     "opponent": null,
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -137,7 +109,7 @@
     "venue": "バルドラール浦安アリーナ",
     "opponent": "トヨタ紡織 サンシャインラビッツ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -151,7 +123,7 @@
     "venue": "バルドラール浦安アリーナ",
     "opponent": "トヨタ紡織 サンシャインラビッツ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -165,7 +137,7 @@
     "venue": "日立市池の川さくらアリーナ",
     "opponent": "日立ハイテク クーガーズ",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -178,8 +150,8 @@
     "homeAway": null,
     "venue": "日立市池の川さくらアリーナ",
     "opponent": "日立ハイテク クーガーズ",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -192,8 +164,8 @@
     "homeAway": null,
     "venue": "豊橋市総合体育館",
     "opponent": "アイシン ウィングス",
-    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames",
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -207,7 +179,7 @@
     "venue": "豊橋市総合体育館",
     "opponent": "アイシン ウィングス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -221,7 +193,7 @@
     "venue": "横須賀アリーナ",
     "opponent": "トヨタ自動車 アンテロープス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -235,7 +207,7 @@
     "venue": "横須賀アリーナ",
     "opponent": "トヨタ自動車 アンテロープス",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -249,7 +221,7 @@
     "venue": "静岡県武道館",
     "opponent": "シャンソン化粧品 シャンソン Vマジック",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   },
   {
     "team": "富士通レッドウェーブ",
@@ -263,6 +235,6 @@
     "venue": "静岡県武道館",
     "opponent": "シャンソン化粧品 シャンソン Vマジック",
     "sourceUrl": "https://sports.jp.fujitsu.com/redwave/pages/nextgames/page/2",
-    "fetchedAt": "2026-12-20T21:02:44.146Z"
+    "fetchedAt": "2026-12-27T21:51:39.428Z"
   }
 ]
